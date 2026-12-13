@@ -3,7 +3,7 @@
 A tiny test package for Xi's package manager.
 
 ```text
-dep mathx https://github.com/<you>/mathx v1.0.0
+dep mathx https://github.com/xilangtesting/mathx v1.0.0
 ```
 
 ```xi
